@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PataFeliz - Everything for the one who loves you most. Demo pet store.">
+    <title>PataFeliz | Pet Store</title>
+    <link rel="icon" href="img/logo.png">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container nav">
+            <a href="#" class="logo"><img src="img/logo.png" alt="PataFeliz logo">Pata<span>Feliz</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div id="auth-area" class="nav-actions"></div>
+                <button class="cart-btn" id="cart-toggle">🛒 Cart <span class="cart-count"
+                        id="cart-count">0</span></button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <div>
+                <h1>Everything for the one who <span>loves you most</span></h1>
+                <p>Quality food, toys and accessories for dogs and cats. Because they deserve the very best.</p>
+                <a href="#products" class="btn">Shop now</a>
+            </div>
+            <img src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=700&q=80" alt="Happy dog and cat">
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container features">
+            <div class="feature">
+                <div class="icon">🚚</div>
+                <h3>Free shipping</h3>
+                <p>On orders over $50</p>
+            </div>
+            <div class="feature">
+                <div class="icon">🌿</div>
+                <h3>Natural products</h3>
+                <p>Carefully selected</p>
+            </div>
+            <div class="feature">
+                <div class="icon">💳</div>
+                <h3>Secure payment</h3>
+                <p>Fast and protected</p>
+            </div>
+            <div class="feature">
+                <div class="icon">❤️</div>
+                <h3>Pet lovers</h3>
+                <p>We understand you</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="products">
+        <div class="container">
+            <h2 class="section-title">Our Products</h2>
+            <p class="section-subtitle">Find the perfect item for your best friend</p>
+            <div class="filters" id="filters"></div>
+            <div class="grid" id="product-grid"></div>
+        </div>
+    </section>
+
+    <section class="section" id="about" style="background:#fff">
+        <div class="container">
+            <h2 class="section-title">About PataFeliz</h2>
+            <p class="section-subtitle" style="max-width:700px;margin:auto">
+                PataFeliz was born from a simple idea: pets are family. We select products that are safe, durable and
+                made with love, so every tail wags a little more.
+            </p>
+        </div>
+    </section>
+
+    <section class="section" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact us</h2>
+            <p class="section-subtitle">We would love to hear from you</p>
+            <form class="contact-form" id="contact-form">
+                <div class="form-group"><input type="text" placeholder="Your name" required></div>
+                <div class="form-group"><input type="email" placeholder="Your email" required></div>
+                <div class="form-group"><textarea rows="4" placeholder="Your message" required></textarea></div>
+                <button class="btn" type="submit">Send message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>🐾 PataFeliz © 2026 — All rights reserved</p>
+            <small>⚠️ Demo project for portfolio purposes. This store is not operational. No real purchases are
+                processed.</small>
+        </div>
+    </footer>
+
+    <div class="overlay" id="overlay"></div>
+    <aside class="cart" id="cart">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button class="cart-close" id="cart-close" aria-label="Close cart">✕</button>
+        </div>
+        <div class="cart-items" id="cart-items"></div>
+        <div class="cart-total"><span>Total:</span><span id="cart-total">$0.00</span></div>
+        <button class="btn btn-block" id="checkout-btn">Checkout</button>
+    </aside>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+
+</html>

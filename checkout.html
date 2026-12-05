@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | PataFeliz</title>
+    <link rel="icon" href="img/logo.png">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container nav">
+            <a href="index.html" class="logo"><img src="img/logo.png" alt="PataFeliz logo">Pata<span>Feliz</span></a>
+            <a href="index.html" class="btn btn-outline">← Continue shopping</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="checkout-layout" id="checkout-view">
+            <section class="panel">
+                <h2>💳 Payment details</h2>
+                <div class="test-cards">
+                    🧪 <strong>Demo mode — use test cards only:</strong><br>
+                    ✅ Success: <code>4242 4242 4242 4242</code> · any future date · any CVV<br>
+                    ❌ Declined: <code>4000 0000 0000 0002</code>
+                </div>
+                <div id="form-error" class="form-error hidden"></div>
+
+                <form id="payment-form" novalidate>
+                    <div class="form-group">
+                        <label for="card-name">Name on card</label>
+                        <input type="text" id="card-name" autocomplete="cc-name">
+                        <div class="error-msg" id="err-name"></div>
+                    </div>
+                    <div class="form-group">
+                        <label for="card-number">Card number</label>
+                        <input type="text" id="card-number" inputmode="numeric" placeholder="1234 5678 9012 3456"
+                            autocomplete="cc-number">
+                        <div class="card-brand" id="card-brand"></div>
+                        <div class="error-msg" id="err-number"></div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="card-expiry">Expiry (MM/YY)</label>
+                            <input type="text" id="card-expiry" inputmode="numeric" placeholder="MM/YY"
+                                autocomplete="cc-exp">
+                            <div class="error-msg" id="err-expiry"></div>
+                        </div>
+                        <div class="form-group">
+                            <label for="card-cvv">CVV</label>
+                            <input type="password" id="card-cvv" inputmode="numeric" maxlength="4" placeholder="123"
+                                autocomplete="cc-csc">
+                            <div class="error-msg" id="err-cvv"></div>
+                        </div>
+                    </div>
+                    <button class="btn btn-block" type="submit" id="pay-btn">Pay now</button>
+                </form>
+            </section>
+
+            <aside class="panel">
+                <h2>🧾 Order summary</h2>
+                <div id="summary-items"></div>
+                <div class="summary-line"><span>Subtotal</span><span id="summary-subtotal">$0.00</span></div>
+                <div class="summary-line"><span>Shipping</span><span id="summary-shipping">$0.00</span></div>
+                <div class="summary-line summary-total"><span>Total</span><span id="summary-total">$0.00</span></div>
+            </aside>
+        </div>
+
+        <section class="panel confirmation hidden" id="confirmation-view">
+            <div class="check">✅</div>
+            <h2>Thank you for your order!</h2>
+            <p>Your payment was processed successfully (simulation).</p>
+            <div class="order-number" id="order-number"></div>
+            <p id="order-detail" style="color:var(--gray)"></p>
+            <br>
+            <a href="index.html" class="btn">Back to store</a>
+        </section>
+    </main>
+
+    <script type="module" src="js/checkout.js"></script>
+</body>
+
+</html>
